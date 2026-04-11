@@ -1,6 +1,7 @@
 import { Col, Nav, Row } from 'react-bootstrap'
 import storeItems from '../data/db.json'
 import { NavLink } from 'react-router-dom'
+import { FormatCurrency } from '../utilities/FormatCurrency'
 
 
 function Home() {
@@ -23,7 +24,7 @@ function Home() {
            <div  style={{width:"100%",height:"300px"}}>
              <img 
               src={item.imgUrl}
-             style={{width:"100%",height:"100%"}}
+             style={{width:"100%",height:"100%", objectFit:"cover"}}
               className="card-img-top" 
               alt="Product Image"/>
 
@@ -31,12 +32,12 @@ function Home() {
           <div className="card-body">
             <h5 className="card-title">{item.name}</h5>
             
-            <p className="card-text text-muted mb-2">
+          
+
+            <h6 className="text-success fw-bold">{FormatCurrency(item.price)}</h6>
+           <p className="card-text text-muted mb-2">
               {item.description}
             </p>
-
-            <h6 className="text-success fw-bold">$ {item.price}</h6>
-
             <a href="#" className="btn btn-primary w-100 mt-2">
               Add to Cart
             </a>
