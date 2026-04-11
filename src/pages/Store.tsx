@@ -1,5 +1,6 @@
 import { Col, Row } from 'react-bootstrap'
 import storeItems from '../data/db.json'
+import { StoreItem } from '../components/StoreItem'
 
 function Store() {
   return (
@@ -10,7 +11,7 @@ function Store() {
        {
         storeItems.map(item=>(
            <Col key={item.id}>
-         
+              <StoreItem {...item}/>
           </Col>
         ))
        }
