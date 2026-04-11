@@ -1,0 +1,60 @@
+[
+  {
+    "id": 1,
+    "name": "Modern Wooden Chair",
+    "price": 89.99,
+    "imgUrl": "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg",
+    "description": "A stylish and durable wooden chair designed for modern interiors."
+  },
+  {
+    "id": 2,
+    "name": "Minimalist Desk Lamp",
+    "price": 45.5,
+    "imgUrl": "https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg",
+    "description": "A sleek desk lamp with adjustable lighting for work or study."
+  },
+  {
+    "id": 3,
+    "name": "Cozy Fabric Sofa",
+    "price": 499.0,
+    "imgUrl": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+    "description": "A comfortable fabric sofa perfect for relaxing in your living room."
+  },
+  
+  {
+    "id": 5,
+    "name": "Indoor Plant Pot Set",
+    "price": 34.99,
+    "imgUrl": "https://images.pexels.com/photos/4503273/pexels-photo-4503273.jpeg",
+    "description": "A set of decorative pots ideal for indoor plants and greenery."
+  },
+  {
+    "id": 6,
+    "name": "Modern Wall Art Frame",
+    "price": 59.99,
+    "imgUrl": "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg",
+    "description": "Elegant wall art frame to enhance your home decor."
+  },
+  
+  {
+    "id": 8,
+    "name": "Glass Coffee Mug Set",
+    "price": 24.99,
+    "imgUrl": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg",
+    "description": "A set of elegant glass mugs perfect for coffee or tea."
+  },
+  {
+    "id": 9,
+    "name": "LED String Lights",
+    "price": 19.99,
+    "imgUrl": "https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg",
+    "description": "Decorative LED string lights to create a warm ambiance."
+  },
+  {
+    "id": 10,
+    "name": "Wooden Bookshelf",
+    "price": 249.99,
+    "imgUrl": "https://images.pexels.com/photos/276224/pexels-photo-276224.jpeg",
+    "description": "Spacious wooden bookshelf for organizing books and decor."
+  }
+]
